@@ -1,0 +1,8 @@
+{
+  "name": "Weekly Meal Planner Generator",
+  "description": "Create a custom 7-day weekly meal planner and auto-sorted grocery list in 100% vector PDF format for US Letter and A4 paper.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
