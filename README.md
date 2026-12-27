@@ -1,3 +1,4 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
 # Weekly Meal Planner Generator
 
 Plan an entire week of meals and build a clean, aisle-sorted shopping list in minutes—ready to print on US Letter or A4 paper as a crisp, 100% vector PDF. **Weekly Meal Planner Generator** automatically groups your grocery items by supermarket department with crisp checkboxes, and lets you switch effortlessly between a single-page fridge sheet with a tear-off grocery strip or a roomy two-page full-size set.
